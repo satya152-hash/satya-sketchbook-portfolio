@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { PROFILE, LINKS, PROJECTS, ROOM_NAMES } from '../../config/portfolio';
+import { PROFILE, LINKS, PROJECTS, OTHER_VERIFIED_PROJECTS, ROOM_NAMES } from '../../config/portfolio';
 import { useScene } from '../../context/SceneContext';
 import '../../styles/SketchbookGuide.scss';
 
@@ -7,7 +7,7 @@ const ROOM_DIRECTORY = [
     { id: 'intro', label: 'Introduction', desc: 'Entrance, character, name & welcome corridor', target: null },
     { id: 'about', label: 'About Me', desc: 'Profile, education, interests & focus cards', target: 'about' },
     { id: 'studio', label: 'Skills Lab', desc: 'Verified tech, learning areas & rotating screens', target: 'studio' },
-    { id: 'gallery', label: 'Project Gallery', desc: 'All 6 project cards with demos & GitHub links', target: 'gallery' },
+    { id: 'gallery', label: 'Project Gallery', desc: 'Four main project cards (Eren AI, SmartBuyer, RaBoard, Loci AI)', target: 'gallery' },
     { id: 'journey', label: 'Learning Journey', desc: 'RGM College & JNTUA floating islands sky flight', target: 'about' },
     { id: 'contact', label: 'Contact Studio', desc: 'Email, GitHub & message-in-a-bottle dock', target: 'contact' },
 ];
@@ -93,7 +93,7 @@ const SketchbookGuide = () => {
                         <nav className="sb-guide-tabs" aria-label="Guide sections">
                             {[
                                 ['guide', 'Explore & Rooms'],
-                                ['projects', 'Projects (6)'],
+                                ['projects', 'Projects (4)'],
                                 ['about', 'About & Contact'],
                             ].map(([id, label]) => (
                                 <button
@@ -144,7 +144,7 @@ const SketchbookGuide = () => {
                             {tab === 'projects' && (
                                 <div className="sb-guide-section">
                                     <p className="sb-guide-intro">
-                                        All six projects from Satya Santosh&apos;s sketchbook. Only verified technologies, features, and links are listed.
+                                        Four main project cards. Unverified tech stacks, repository links, live demos, and screenshots are intentionally left blank until verified from source code.
                                     </p>
                                     <div className="sb-projects-grid">
                                         {PROJECTS.map((p) => (
@@ -173,12 +173,48 @@ const SketchbookGuide = () => {
                                                         </a>
                                                     )}
                                                     {!p.url && !p.repoUrl && (
-                                                        <span className="sb-link-note">Links not added yet</span>
+                                                        <span className="sb-link-note">{p.proposedStackNote || 'Links & stack pending verification'}</span>
                                                     )}
                                                 </div>
                                             </article>
                                         ))}
                                     </div>
+
+                                    {OTHER_VERIFIED_PROJECTS?.length > 0 && (
+                                        <>
+                                            <h3 className="sb-h3">Additional Verified Builds (Skills Lab)</h3>
+                                            <div className="sb-projects-grid">
+                                                {OTHER_VERIFIED_PROJECTS.map((p) => (
+                                                    <article key={p.id} className="sb-project-card">
+                                                        <div className="sb-project-head">
+                                                            <h3>{p.title}</h3>
+                                                            <span className="sb-project-cat">{p.category}</span>
+                                                        </div>
+                                                        <p className="sb-project-desc">{p.description}</p>
+                                                        {p.techStack?.length > 0 && (
+                                                            <div className="sb-tags">
+                                                                {p.techStack.map((t) => (
+                                                                    <span key={t} className="sb-tag">{t}</span>
+                                                                ))}
+                                                            </div>
+                                                        )}
+                                                        <div className="sb-project-links">
+                                                            {p.url && (
+                                                                <a href={p.url} target="_blank" rel="noopener noreferrer" className="sb-link-btn primary">
+                                                                    Live Demo ↗
+                                                                </a>
+                                                            )}
+                                                            {p.repoUrl && (
+                                                                <a href={p.repoUrl} target="_blank" rel="noopener noreferrer" className="sb-link-btn">
+                                                                    GitHub ↗
+                                                                </a>
+                                                            )}
+                                                        </div>
+                                                    </article>
+                                                ))}
+                                            </div>
+                                        </>
+                                    )}
                                 </div>
                             )}
 

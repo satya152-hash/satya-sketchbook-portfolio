@@ -2,14 +2,12 @@
 
 An interactive, hand-drawn **3D sketchbook portfolio** built with React, Three.js, React Three Fiber, GSAP, and Vite. Every room starts as a pencil-on-paper sketch and reveals coloured-pencil artwork as you explore.
 
-> **Note on character artwork:** Until Satya Santosh's pencil-art portrait is provided, the portfolio uses a clean, anonymous sketchbook mascot placeholder. Run `python3 scripts/apply_avatar.py <your-pencil-art.png>` to drop your real portrait into all 9 corridor frames, the entrance window, the About cloud, and the social share preview (`og-image.webp`).
-
 ## Rooms & Experience
 
-- **Introduction (Entrance & Infinite Corridor)** — Hand-drawn entrance doors, animated character, `SATYA` scribble typography, interactive corridor frames, and welcome guide.
+- **Introduction (Entrance & Infinite Corridor)** — Hand-drawn entrance doors, anonymous sketchbook mascot character, `SATYA` scribble typography, interactive corridor frames, and welcome guide.
 - **About & Learning Journey (`about`)** — Infinite paper-airplane sky flight featuring Satya's intro cloud, **Focus / Learn / Goals** cards, **RGM College** & **JNTUA** floating 3D islands, and 10 interactive skill/focus balloons.
-- **Skills Lab (`studio`)** — Rotating 3D tower of hand-drawn TVs (6 projects), desktop monitors (verified skills & learning areas), and phones (verified links & repos).
-- **Project Gallery (`gallery`)** — Clothesline balcony displaying all 6 projects (**BitForBite**, **Eren AI**, **SpendWise**, **SmartBuyer**, **RaBoard**, **Loci AI**) with sketch + coloured-pencil card fronts, flip animations, verified tech logos, and live/GitHub buttons.
+- **Skills Lab (`studio`)** — Rotating 3D tower of hand-drawn TVs (the 4 main projects plus verified builds BitForBite and SpendWise), desktop monitors (verified skills & learning areas), and phones (verified links & repos).
+- **Project Gallery (`gallery`)** — Clothesline balcony displaying the **4 main project cards** (**Eren AI**, **SmartBuyer**, **RaBoard**, **Loci AI**), with unverified tech stacks, links, and screenshots clearly kept blank until verified from source code.
 - **Contact Studio (`contact`)** — Ocean pier with floating barrels for verified links (`GitHub`, `BitForBite`) and email contact (`mailto:`).
 - **Accessible Fallback Navigation (`Guide` button)** — Always-available notebook drawer with direct room jumps, keyboard/mouse/touch instructions, full readable project cards, education, skills, and contact info.
 

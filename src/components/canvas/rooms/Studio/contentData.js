@@ -2,7 +2,8 @@
  * Studio Content Data — Satya Santosh's Skills Lab & Project Screens.
  *
  * Device shapes: 'tv' (wide CRT), 'monitor' (desktop), 'phone' (vertical).
- * TVs showcase the 6 projects, monitors showcase verified skills & learning areas,
+ * TVs showcase the 4 main projects + 2 verified builds (BitForBite, SpendWise),
+ * monitors showcase verified skills & learning areas,
  * and phones showcase verified profiles & live/repo links.
  */
 import { LINKS } from '../../../../config/portfolio';
@@ -19,60 +20,62 @@ const mon = (i) => ({ frontTexture: S(`monitorfront_skill${i}`), paintedFrontTex
 const ph = (i) => ({ frontTexture: S(`phonefront_link${i}`), paintedFrontTexture: S(`phonefront_link${i}_painted`) });
 
 const RAW_CONTENT_DATA = [
-    // ============ Projects (TVs) ============
-    {
-        id: 'pr-bitforbite',
-        platform: 'project',
-        title: 'BitForBite',
-        date: 'Live Project',
-        ...tv('bitforbite'),
-        description: 'Coding and learning platform inspired by LeetCode and CodeChef. Live web demo hosted on Render.',
-        url: 'https://bitforbite.onrender.com',
-    },
+    // ============ 4 Main Projects (TVs) ============
     {
         id: 'pr-erenai',
         platform: 'project',
         title: 'Eren AI',
-        date: 'AI Project',
+        date: 'Main Project',
         ...tv('erenai'),
-        description: 'Personal AI assistant project focused on helpful conversational workflows.',
+        description: 'Android AI voice assistant focused on voice interaction, conversational assistance, and phone automation concepts. Proposed stack (Kotlin, Jetpack Compose, Python, FastAPI, Room) is not yet verified as implemented.',
         url: '',
-    },
-    {
-        id: 'pr-spendwise',
-        platform: 'project',
-        title: 'SpendWise',
-        date: 'Django Project',
-        ...tv('spendwise'),
-        description: 'Django expense tracker verified on GitHub: add/delete validated expenses, 8 categories, month filter, monthly stats, category breakdown, and 6-month trend report using SQLite.',
-        url: 'https://github.com/satya152-hash/Django-projects',
     },
     {
         id: 'pr-smartbuyer',
         platform: 'project',
         title: 'SmartBuyer',
-        date: 'App Project',
+        date: 'Main Project',
         ...tv('smartbuyer'),
-        description: 'Smart product discovery application built to help users explore and compare choices thoughtfully.',
+        description: 'Multi-platform product discovery and comparison project covering product search using text and images across shopping platforms. Actual implementation stack needs verification.',
         url: '',
     },
     {
         id: 'pr-raboard',
         platform: 'project',
         title: 'RaBoard',
-        date: 'Language Tool',
+        date: 'Main Project',
         ...tv('raboard'),
-        description: 'Roman Telugu keyboard project for typing Telugu naturally using Roman letters.',
+        description: 'Roman Telugu keyboard — an Android keyboard project. Actual implementation stack and completed features need verification.',
         url: '',
     },
     {
         id: 'pr-lociai',
         platform: 'project',
         title: 'Loci AI',
-        date: 'Offline AI',
+        date: 'Main Project',
         ...tv('lociai'),
-        description: 'Private offline AI project exploring local intelligence with a privacy-first mindset.',
+        description: 'Private, offline AI assistant with local AI model integration as part of the project description. Actual model and implementation stack need verification.',
         url: '',
+    },
+
+    // ============ Additional Verified Builds (TVs) ============
+    {
+        id: 'pr-bitforbite',
+        platform: 'project',
+        title: 'BitForBite',
+        date: 'Verified Live',
+        ...tv('bitforbite'),
+        description: 'Coding and learning platform inspired by LeetCode and CodeChef. Live web demo hosted on Render.',
+        url: 'https://bitforbite.onrender.com',
+    },
+    {
+        id: 'pr-spendwise',
+        platform: 'project',
+        title: 'SpendWise',
+        date: 'Verified Repo',
+        ...tv('spendwise'),
+        description: 'Django expense tracker verified on GitHub: add/delete validated expenses, 8 categories, month filter, monthly stats, category breakdown, and 6-month trend report using SQLite.',
+        url: 'https://github.com/satya152-hash/Django-projects',
     },
 
     // ============ Skills & Learning Areas (Monitors) ============
@@ -118,7 +121,7 @@ const RAW_CONTENT_DATA = [
         title: 'Artificial Intelligence',
         date: 'Focus Area',
         ...mon(4),
-        description: 'Exploring personal AI assistants (Eren AI) and privacy-first offline AI workflows (Loci AI).',
+        description: 'Exploring voice/conversational AI assistants (Eren AI) and private offline AI workflows (Loci AI).',
         url: '',
     },
     {
@@ -127,7 +130,7 @@ const RAW_CONTENT_DATA = [
         title: 'Android & UI/UX Design',
         date: 'Interest Area',
         ...mon(5),
-        description: 'Designing approachable interfaces and exploring Android application development and innovative products.',
+        description: 'Designing approachable interfaces and exploring Android application development (Eren AI, RaBoard).',
         url: '',
     },
 

@@ -37,7 +37,7 @@ export const GALLERY_INTERACTION_AUDIO_SETTINGS = {
 // Projects come from src/config/portfolio.js
 const FALLBACK_PROJECTS = PROJECTS;
 
-const PROJECT_COUNT = 12; // Symmetrical loop (6 projects x 2)
+const PROJECT_COUNT = 8; // Symmetrical loop (4 main projects x 2)
 const GAP = 2.5;
 
 // Zmień te wartości aby dopasować proporcje ptaka (legacy ratio 1.41)
@@ -195,18 +195,17 @@ const GalleryRoom = ({ showRoom, onReady, isExiting, isWarmup }) => {
     const backTextureRaw = useTexture(canHover ? '/textures/gallery/tylkartki_painted.webp' : '/textures/gallery/tylkartki.webp');
     const overlayTextureRaw = useTexture(canHover ? '/textures/gallery/przyciskdotylukartki_painted.webp' : '/textures/gallery/przyciskdotylukartki.webp');
 
-    // Preload tech stack logos to prevent stuttering on first flip
-    // We use the same conditional logic: painted on desktop, regular on touch
     const allLogos = useMemo(() => {
         const names = TECH_LOGOS;
+        if (!names || names.length === 0) return [];
         return names.map(name => {
             if (!canHover) return `/textures/gallery/${name}.webp`;
             if (name === 'csslogo') return `/textures/gallery/css3logo_painted.webp`;
             return `/textures/gallery/${name}_painted.webp`;
         });
     }, [canHover]);
-    
-    useTexture(allLogos);
+
+    useTexture(allLogos.length > 0 ? allLogos : ['data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7']);
 
     // Construct the full list of projects (repeated) with textures attached
     const projects = useMemo(() => {

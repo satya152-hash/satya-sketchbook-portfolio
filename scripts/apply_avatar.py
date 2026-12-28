@@ -194,7 +194,7 @@ def build_og_image(char_rgba: Image.Image):
     d.text((80, 286), "< aspiring software developer />", font=f_role, fill=(58, 58, 58))
     d.text((82, 360), "B.Tech CSE (Cyber Security) · RGM College · JNTUA", font=f_sub, fill=(92, 92, 92))
     d.text((82, 410), "Python · Django · AI · Web Apps · 3D Sketchbook", font=f_sub, fill=(92, 92, 92))
-    d.text((82, 492), "BitForBite · Eren AI · SpendWise · SmartBuyer · RaBoard · Loci AI", font=f_tag, fill=(44, 96, 118))
+    d.text((82, 492), "Eren AI · SmartBuyer · RaBoard · Loci AI", font=f_tag, fill=(44, 96, 118))
 
     # Place character on the right
     scale = 540 / char_rgba.height

@@ -47,7 +47,7 @@ const ScreenReaderOverlay = () => {
                             </li>
                             <li>
                                 <button onClick={() => teleportTo('gallery')} type="button">
-                                    Project Gallery — Six illustrated projects including BitForBite and SpendWise
+                                    Project Gallery — Four main projects: Eren AI, SmartBuyer, RaBoard, and Loci AI
                                 </button>
                             </li>
                             <li>
@@ -98,7 +98,7 @@ const ScreenReaderOverlay = () => {
                         {currentRoom === 'gallery' && (
                             <div aria-label="Project gallery content">
                                 <h3>Project Gallery</h3>
-                                <p>Browse six project cards hanging on a clothesline. Click a card to flip it for details and links.</p>
+                                <p>Browse four main project cards hanging on a clothesline. Click a card to flip it for verified details.</p>
 
                                 <ul>
                                     {projects.map((p, i) => (

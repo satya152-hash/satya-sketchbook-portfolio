@@ -133,21 +133,14 @@ export const GALLERY_TEXTURES_BASE = [
 ];
 
 export const GALLERY_TEXTURES_VERSIONED = [
-    // Project cards (6)
-    'bitforbiteprzod',
+    // Main project cards (4)
     'erenprzod',
-    'spendwiseprzod',
     'smartbuyerprzod',
     'raboardprzod',
     'lociaiprzod',
     // Card back
     'tylkartki',
     'przyciskdotylukartki',
-    // Verified tech stack logos
-    'pythonlogo',
-    'djangologo',
-    'htmllogo',
-    'csslogo',
 ];
 
 export const GALLERY_TEXTURES = [

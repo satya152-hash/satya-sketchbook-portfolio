@@ -23,7 +23,7 @@ const ROOM_META = {
     gallery: {
         path: '/gallery',
         title: "Project Gallery — Satya Santosh",
-        description: 'Explore BitForBite, Eren AI, SpendWise, SmartBuyer, RaBoard, and Loci AI presented as interactive hand-drawn 3D project cards.',
+        description: 'Explore Eren AI, SmartBuyer, RaBoard, and Loci AI presented as interactive hand-drawn 3D project cards.',
     },
     studio: {
         path: '/studio',

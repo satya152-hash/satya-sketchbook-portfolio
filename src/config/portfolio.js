@@ -1,8 +1,8 @@
 /**
  * ============================================================
  *  PORTFOLIO CONTENT — Satya Santosh 3D Sketchbook Portfolio
- *  All personal content uses ONLY verified details.
- *  Empty strings ('') mark details/links waiting to be added.
+ *  Only verified personal details, projects, and links are filled.
+ *  Unverified links, stacks, and screenshots are left empty ('').
  *  Images live in /public/textures — see PERSONALIZE.md.
  * ============================================================
  */
@@ -53,33 +53,16 @@ export const LINKS = {
 // ---------- Corridor doors, map menu and page titles ----------
 // Room ids (gallery / studio / about / contact) are internal and fixed.
 export const ROOM_NAMES = {
-    gallery: { sign: 'PROJECTS', menu: 'Project Gallery', subtitle: 'Six illustrated project builds' },
+    gallery: { sign: 'PROJECTS', menu: 'Project Gallery', subtitle: 'Four main project cards' },
     studio: { sign: 'SKILLS LAB', menu: 'Skills Lab', subtitle: 'Tech, learning areas & project screens' },
     about: { sign: 'ABOUT ME', menu: 'About & Journey', subtitle: 'Profile, interests, journey & skills' },
     contact: { sign: 'CONTACT', menu: 'Contact Studio', subtitle: 'Email & verified social links' },
 };
 
-// ---------- Projects room (cards on the clothesline) ----------
+// ---------- Main Project Gallery (4 cards on the clothesline) ----------
 const g = (name) => `/textures/gallery/${name}.webp`;
 
 export const PROJECTS = [
-    {
-        id: 'bitforbite',
-        title: 'BITFORBITE',
-        front: g('bitforbiteprzod'),
-        painted: g('bitforbiteprzod_painted'),
-        url: 'https://bitforbite.onrender.com',
-        repoUrl: '',
-        category: 'Coding & Learning Platform',
-        description:
-            'A coding and learning platform inspired by LeetCode and CodeChef, built for practicing programming problems and learning step by step.',
-        features: [
-            'Coding & problem-solving platform inspired by LeetCode and CodeChef',
-            'Structured learning workflow for programming practice',
-            'Live web deployment on Render',
-        ],
-        techStack: [], // Verified stack not provided yet (repository is private)
-    },
     {
         id: 'erenai',
         title: 'EREN AI',
@@ -87,32 +70,15 @@ export const PROJECTS = [
         painted: g('erenprzod_painted'),
         url: '',
         repoUrl: '',
-        category: 'Personal AI Assistant',
+        category: 'Android AI Voice Assistant',
         description:
-            'A personal AI assistant project focused on helpful conversational workflows and everyday productivity.',
+            'Android AI voice assistant focused on voice interaction, conversational assistance, and phone automation concepts. Proposed stack (Kotlin, Jetpack Compose, Python, FastAPI, Room) is not yet verified as implemented.',
         features: [
-            'Personal AI assistant project concept',
-            'Conversational chat-first interaction style',
+            'Voice interaction and conversational assistance',
+            'Phone automation concepts',
         ],
-        techStack: [], // Leave empty until verified repository/stack details are added
-    },
-    {
-        id: 'spendwise',
-        title: 'SPENDWISE',
-        front: g('spendwiseprzod'),
-        painted: g('spendwiseprzod_painted'),
-        url: '',
-        repoUrl: 'https://github.com/satya152-hash/Django-projects',
-        category: 'Django Expense Tracker',
-        description:
-            'A Django expense tracker with monthly filtering, validated add/delete forms, 8 expense categories, monthly stats, category breakdowns, and 6-month spending reports.',
-        features: [
-            'Add and delete expenses with amount validation (min 0.01)',
-            '8 categories: Food, Travel, Shopping, Education, Entertainment, Bills, Health, Other',
-            'Month selector with monthly total, count, and average stats',
-            'Category breakdown report and 6-month spending trend data',
-        ],
-        techStack: [g('pythonlogo'), g('djangologo'), g('htmllogo'), g('csslogo')],
+        proposedStackNote: 'Proposed (unverified): Kotlin, Jetpack Compose, Python, FastAPI, Room',
+        techStack: [], // Actual implemented stack needs verification
     },
     {
         id: 'smartbuyer',
@@ -121,14 +87,16 @@ export const PROJECTS = [
         painted: g('smartbuyerprzod_painted'),
         url: '',
         repoUrl: '',
-        category: 'Product Discovery App',
+        category: 'Multi-Platform Product Discovery',
         description:
-            'A smart product discovery application designed to help users explore and evaluate options more thoughtfully.',
+            'Multi-platform product discovery and comparison project covering product search using text and images across shopping platforms. Actual implementation stack needs verification.',
         features: [
-            'Smart product discovery workflow',
-            'Focused browsing and comparison experience',
+            'Product discovery across shopping platforms',
+            'Product search using text and images',
+            'Product comparison',
         ],
-        techStack: [], // Leave empty until verified repository/stack details are added
+        proposedStackNote: 'Implementation stack needs verification',
+        techStack: [], // Actual implemented stack needs verification
     },
     {
         id: 'raboard',
@@ -139,12 +107,12 @@ export const PROJECTS = [
         repoUrl: '',
         category: 'Roman Telugu Keyboard',
         description:
-            'A Roman Telugu keyboard project making it easier to type Telugu naturally using Roman letters.',
+            'Roman Telugu keyboard — an Android keyboard project. Actual implementation stack and completed features need verification.',
         features: [
-            'Roman-letter input to Telugu script workflow',
-            'Designed for everyday Telugu messaging',
+            'Roman Telugu keyboard for Android (completed features pending verification)',
         ],
-        techStack: [], // Leave empty until verified repository/stack details are added
+        proposedStackNote: 'Implementation stack & features need verification',
+        techStack: [], // Actual implemented stack needs verification
     },
     {
         id: 'lociai',
@@ -153,24 +121,43 @@ export const PROJECTS = [
         painted: g('lociaiprzod_painted'),
         url: '',
         repoUrl: '',
-        category: 'Private Offline AI',
+        category: 'Private Offline AI Assistant',
         description:
-            'A private offline AI project exploring local intelligence with a strong focus on privacy and zero cloud dependency.',
+            'Private, offline AI assistant with local AI model integration as part of the project description. Actual model and implementation stack need verification.',
         features: [
-            'Privacy-first offline AI project',
-            'Local-first approach focused on user data control',
+            'Private, offline AI assistant',
+            'Local AI model integration (model & stack pending verification)',
         ],
-        techStack: [], // Leave empty until verified repository/stack details are added
+        proposedStackNote: 'Actual model & implementation stack need verification',
+        techStack: [], // Actual implemented stack needs verification
+    },
+];
+
+// Additional verified builds (displayed in Skills Lab & Guide; not in the 4 main gallery cards)
+export const OTHER_VERIFIED_PROJECTS = [
+    {
+        id: 'bitforbite',
+        title: 'BITFORBITE',
+        category: 'Coding & Learning Platform',
+        description: 'Coding and learning platform inspired by LeetCode and CodeChef. Live web demo hosted on Render.',
+        url: 'https://bitforbite.onrender.com',
+        repoUrl: '',
+        techStack: [],
+    },
+    {
+        id: 'spendwise',
+        title: 'SPENDWISE',
+        category: 'Django Expense Tracker',
+        description:
+            'Verified Django expense tracker from GitHub: validated add/delete forms, 8 categories, month filter, monthly stats, category breakdown, and 6-month trend reports using SQLite.',
+        url: '',
+        repoUrl: 'https://github.com/satya152-hash/Django-projects',
+        techStack: ['Python', 'Django', 'HTML', 'CSS', 'SQLite'],
     },
 ];
 
 // Every logo referenced in PROJECTS must be listed here (file names in /public/textures/gallery, without .webp)
-export const TECH_LOGOS = [
-    'pythonlogo',
-    'djangologo',
-    'htmllogo',
-    'csslogo',
-];
+export const TECH_LOGOS = [];
 
 // ---------- About room (Intro, Focus/Interests, Learning Journey, Skills) ----------
 const a = (name) => `/textures/about/${name}.webp`;
