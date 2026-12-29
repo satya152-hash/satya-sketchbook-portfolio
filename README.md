@@ -11,41 +11,6 @@ An interactive, hand-drawn **3D sketchbook portfolio** built with React, Three.j
 - **Contact Studio (`contact`)** — Ocean pier with floating barrels for verified links (`GitHub`, `BitForBite`) and email contact (`mailto:`).
 - **Accessible Fallback Navigation (`Guide` button)** — Always-available notebook drawer with direct room jumps, keyboard/mouse/touch instructions, full readable project cards, education, skills, and contact info.
 
-## Local Setup
-
-```bash
-npm install
-npm run dev
-```
-
-Open the local URL printed by Vite (typically `http://localhost:5173`).
-
-### Production Build
-
-```bash
-npm run build
-npm run preview
-```
-
-`npm run build` outputs to `dist/` and copies `dist/index.html` to `dist/404.html` so deep links (`/about`, `/gallery`, `/studio`, `/contact`) work on static hosts.
-
-## Personalizing & Swapping Your Character Art
-
-All portfolio content lives in one file: `src/config/portfolio.js` (plus `src/components/canvas/rooms/Studio/contentData.js` for the rotating Skills Lab screens).
-
-To replace the placeholder mascot with your own full-body pencil-art illustration:
-
-```bash
-python3 scripts/apply_avatar.py path/to/your-pencil-art.png
-```
-
-Pass `--update-favicon` if you also want `public/favico.png` updated with a circular cropped badge.
-
-## Deploy to GitHub & Vercel / Netlify
-
-1. Create a new GitHub repository (e.g. `satya-sketchbook-portfolio`).
-2. Push this project:
-
 ```bash
 git remote set-url origin https://github.com/satya152-hash/satya-sketchbook-portfolio.git
 git branch -M main
